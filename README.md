@@ -14,6 +14,7 @@ D012FFRT pack (which is not included here). They need the player's own copy of t
   with Lanczos so faces are not redrawn, the original colour is kept under transparent pixels, and tiny text is not left to the model.
   The title screen's copyright strip is upscaled with `texpack_crisp.py`. About a third are palette PNGs (lossless where used, quantized
   only when the measured error stays under 42 dB PSNR).
+- 126 textures of the downloadable content (DLC costumes and their icons; `"kind": "dlc"`), read from the installed DLC files, not covered by D012FFRT.
 - The EU release has the same textures (same ids), so one set serves both.
 
 Real-ESRGAN: Xintao Wang et al., BSD-3-Clause, https://github.com/xinntao/Real-ESRGAN. The artwork belongs to Square Enix; this is an

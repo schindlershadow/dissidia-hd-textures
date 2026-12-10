@@ -20,3 +20,9 @@ Real-ESRGAN: Xintao Wang et al., BSD-3-Clause, https://github.com/xinntao/Real-E
 unofficial fan project, not affiliated with or endorsed by Square Enix.
 
 `manifest.json`: `{id: {w, h, kind}}` with the original size of each texture.
+
+## Updates
+
+`hashes.txt` lists every texture with a hash of its file (`tools/make_hashes.py`). The game checks it in the background (at most every
+6 hours) and downloads only the textures that changed, so an installed pack stays current without downloading it again. After changing
+textures, run `python3 tools/make_hashes.py` and commit `hashes.txt` with them.

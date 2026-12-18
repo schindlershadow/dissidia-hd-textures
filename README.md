@@ -1,6 +1,6 @@
 # Dissidia 012 HD textures
 
-Upscaled replacement textures for [Dissidia Recomp](https://github.com/schindlershadow/dissidia): 3,366 PNGs named by the
+Upscaled replacement textures for [Dissidia Recomp](https://github.com/schindlershadow/dissidia): 3,732 PNGs named by the
 recomp's texture-pack id (`textures/<id>.png`). The installer downloads them when "HD textures" is selected, next to the community
 D012FFRT pack (which is not included here). They need the player's own copy of the game; nothing here runs without it.
 
@@ -15,6 +15,10 @@ D012FFRT pack (which is not included here). They need the player's own copy of t
   The title screen's copyright strip is upscaled with `texpack_crisp.py`. About a third are palette PNGs (lossless where used, quantized
   only when the measured error stays under 42 dB PSNR).
 - 126 textures of the downloadable content (DLC costumes and their icons; `"kind": "dlc"`), read from the installed DLC files, not covered by D012FFRT.
+- About 300 art textures (character portraits, select/assist/HUD icons, pre-battle portraits, main-menu figures, summon art, the title
+  screen) are redrawn by Google's Gemini image model (Gemini 3 Pro Image) from the PSP original, one texture (or one atlas piece) at a
+  time, and kept only after a side-by-side review; their transparency is the original's, upscaled. Small English text in about 120
+  textures is set again in fonts by `games/dissidia/tools/texpack_patches.py` in the main repository.
 - The EU release has the same textures (same ids), so one set serves both.
 
 Real-ESRGAN: Xintao Wang et al., BSD-3-Clause, https://github.com/xinntao/Real-ESRGAN. The artwork belongs to Square Enix; this is an

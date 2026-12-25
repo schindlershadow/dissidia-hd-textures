@@ -1,6 +1,6 @@
 # Dissidia 012 HD textures
 
-Upscaled replacement textures for [Dissidia Recomp](https://github.com/schindlershadow/dissidia): 3,850 PNGs named by the
+Upscaled replacement textures for [Dissidia Recomp](https://github.com/schindlershadow/dissidia): 3,862 PNGs named by the
 recomp's texture-pack id (`textures/<id>.png`). The installer downloads them when "HD textures" is selected, next to the community
 D012FFRT pack (which is not included here). They need the player's own copy of the game; nothing here runs without it.
 
